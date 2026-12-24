@@ -1,8 +1,11 @@
 {
- "ban": "2.0",
- "ngay": "24/12/2026",
+ "ban": "2.1",
+ "ngay": "25/12/2026",
  "nguon": "https://thayhanhtieuhoc-web.github.io/cau-noi-tieng-viet/",
  "lichSu": [
+  {"ban": "2.1", "ngay": "25/12/2026", "ten": "Góp ý cho app", "moi": [
+   "Nút Góp ý: thầy cô, phụ huynh và các em gửi ý kiến, đề nghị thêm nội dung hoặc báo lỗi thẳng về thầy Hạnh.",
+   "Phần Hướng dẫn có thêm bước Góp ý, đọc bằng giọng thầy Hạnh."]},
   {"ban": "2.0", "ngay": "24/12/2026", "ten": "Nhịp Cầu Tiếng Việt", "moi": [
    "Tên mới, giao diện mới: cây cầu sáu nhịp sáng dần theo việc em luyện mỗi ngày.",
    "Giọng đọc của thầy Hạnh cho bài đọc, từ ngữ, tục ngữ, ca dao và phần hướng dẫn.",

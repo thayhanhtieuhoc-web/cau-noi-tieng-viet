@@ -1,8 +1,13 @@
 {
- "ban": "2.1",
+ "ban": "2.2",
  "ngay": "25/12/2026",
  "nguon": "https://thayhanhtieuhoc-web.github.io/cau-noi-tieng-viet/",
  "lichSu": [
+  {"ban": "2.2", "ngay": "25/12/2026", "ten": "Theo dõi việc luyện theo lớp", "moi": [
+   "Thêm ô Tên lớp: hai lớp cùng có mã HS01 vẫn được ghi riêng. Mỗi lớp có thể dùng một đường dẫn riêng.",
+   "Sổ tiến bộ cho biết số mã, nhóm đã luyện và số ngày luyện trên máy.",
+   "Kết quả Đọc hiểu, Kho tri thức cũng gửi được về bảng của thầy cô.",
+   "Nút «Gửi sổ cũ trên máy này» dành cho thầy cô."]},
   {"ban": "2.1", "ngay": "25/12/2026", "ten": "Góp ý cho app", "moi": [
    "Nút Góp ý: thầy cô, phụ huynh và các em gửi ý kiến, đề nghị thêm nội dung hoặc báo lỗi thẳng về thầy Hạnh.",
    "Phần Hướng dẫn có thêm bước Góp ý, đọc bằng giọng thầy Hạnh."]},
